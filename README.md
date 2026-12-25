@@ -1,6 +1,6 @@
-# Desktop workspace
+# AliOS Portfolio
 
-This is a responsive desktop-style workspace built with Next.js, React, and Tailwind CSS.
+This is a responsive desktop-style portfolio built with Next.js and Tailwind CSS.
 
 ## Run locally
 
