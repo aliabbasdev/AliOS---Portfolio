@@ -1,0 +1,130 @@
+.page > :nth-child(1),
+.page > :nth-child(2),
+.page > :nth-child(3),
+.page > :nth-child(4),
+.page > :nth-child(5),
+.page > :nth-child(6),
+.page > :nth-child(7),
+.page > :nth-child(8) {
+    animation: portfolio-enter 650ms cubic-bezier(0.2, 0.7, 0.3, 1) both;
+}
+
+.page > :nth-child(2) {
+    animation-delay: 70ms;
+}
+
+.page > :nth-child(3) {
+    animation-delay: 130ms;
+}
+
+.page > :nth-child(4) {
+    animation-delay: 190ms;
+}
+
+.page > :nth-child(5) {
+    animation-delay: 250ms;
+}
+
+.page > :nth-child(6) {
+    animation-delay: 310ms;
+}
+
+.page > :nth-child(7) {
+    animation-delay: 370ms;
+}
+
+.page > :nth-child(8) {
+    animation-delay: 430ms;
+}
+
+.profileImage {
+    object-fit: cover;
+    object-position: center;
+    box-shadow: 0 0 24px rgb(34 211 238 / 16%);
+}
+
+.halo {
+    animation: portrait-glow 5s ease-in-out infinite;
+}
+
+.badgeCurious,
+.badgeBuilder {
+    will-change: transform;
+}
+
+.badgeCurious {
+    animation: float-curious 7s ease-in-out infinite;
+}
+
+.badgeBuilder {
+    animation: float-builder 8s ease-in-out infinite;
+    animation-delay: -3s;
+}
+
+.projectCard {
+    transition: box-shadow 300ms ease;
+}
+
+.projectCard:hover {
+    box-shadow: 0 12px 40px rgb(34 211 238 / 8%);
+}
+
+@keyframes portfolio-enter {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes portrait-glow {
+    0%,
+    100% {
+        opacity: 0.55;
+        transform: scale(0.92);
+    }
+
+    50% {
+        opacity: 0.95;
+        transform: scale(1.04);
+    }
+}
+
+@keyframes float-curious {
+    0%,
+    100% {
+        transform: translate3d(0, 0, 0);
+    }
+
+    50% {
+        transform: translate3d(5px, -8px, 0);
+    }
+}
+
+@keyframes float-builder {
+    0%,
+    100% {
+        transform: translate3d(0, 0, 0);
+    }
+
+    50% {
+        transform: translate3d(-5px, 8px, 0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .page > :nth-child(n),
+    .halo,
+    .badgeCurious,
+    .badgeBuilder {
+        animation: none;
+    }
+
+    .projectCard {
+        transition: none;
+    }
+}
