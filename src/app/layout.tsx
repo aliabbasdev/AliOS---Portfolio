@@ -14,8 +14,8 @@ const geistMono = Geist_Mono({
 })
 
 export const metadata: Metadata = {
-  title: "Desktop",
-  description: "A responsive desktop workspace for folders and applications.",
+  title: "Ali F. Abbas",
+  description: "A Full-Stack Engineer.",
 }
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
